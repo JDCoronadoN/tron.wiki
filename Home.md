@@ -14,8 +14,8 @@ Proyecto de desarrollo del videojuego "TRON" basado en GODOT con metodología Sc
 8. **[MTBF y MTTR](MTBF-y-MTTR)**
 9. **[Aplicación ACS](Aplicacion-ACS)**
 10. **[Gestión del Proyecto](Gestion-del-Proyecto)**
-11. **[Estandares de desarrollo](Estandares de desarrollo)**
-12. **[Pruebas de Calidad](Pruebas de Calidad)**
+11. **[Estandares de desarrollo](Estandares-de-desarrollo)**
+12. **[Pruebas de Calidad](Pruebas-de-Calidad)**
 
 ---
 
